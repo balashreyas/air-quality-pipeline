@@ -1,0 +1,47 @@
+name: Daily air quality pipeline
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 01:30 UTC = 07:00 in India
+  workflow_dispatch:        # adds the "Run workflow" button
+    inputs:
+      days:
+        description: "Past days to load (1 to 92)"
+        default: "3"
+
+permissions:
+  contents: write           # save new data back to the repository
+  issues: write             # open alert issues
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python pipeline.py --days "$DAYS"
+        env:
+          DAYS: ${{ github.event.inputs.days || '3' }}
+      - name: Save new data to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data REPORT.md
+          git diff --cached --quiet || git commit -m "Daily data update"
+          git pull --rebase
+          git push
+      - name: Open an issue for high pollution
+        if: hashFiles('alerts.md') != ''
+        run: gh issue create --title "Air quality alert $(date +%F)" --body-file alerts.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Open an issue if the pipeline failed
+        if: failure()
+        run: gh issue create --title "Pipeline failed $(date +%F)" --body "Details - $RUN_URL"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
