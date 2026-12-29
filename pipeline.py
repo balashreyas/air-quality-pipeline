@@ -45,7 +45,7 @@ log = logging.getLogger("pipeline")
 
 
 def read_cities():
-    """Read the list of cities from cities.csv."""
+    #"""Read the list of cities from cities.csv."""
     with open(CITIES_PATH, newline="", encoding="utf-8") as file:
         return [
             {
