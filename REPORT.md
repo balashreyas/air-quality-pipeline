@@ -1,28 +1,34 @@
 # Air quality report
 
-Last updated: 01 Jan 2027, 14:18 IST. PM values are in µg/m³ and are model estimates.
+Last updated: 02 Jan 2027, 13:43 IST. PM values are in µg/m³ and are model estimates.
 
 ## Latest reading in each city
 
 | city | measured_at | pm2_5 | pm10 |
 | --- | --- | --- | --- |
-| Mumbai | 2027-01-01 14:00 | 104.1 | 105.2 |
-| Chennai | 2027-01-01 14:00 | 69.2 | 78.5 |
-| Delhi | 2027-01-01 14:00 | 59.4 | 59.6 |
-| Kolkata | 2027-01-01 14:00 | 54.0 | 55.9 |
-| Hyderabad | 2027-01-01 14:00 | 36.4 | 38.3 |
-| Bengaluru | 2027-01-01 14:00 | 22.9 | 24.6 |
+| Kolkata | 2027-01-02 13:00 | 99.7 | 102.0 |
+| Mumbai | 2027-01-02 13:00 | 93.4 | 94.5 |
+| Delhi | 2027-01-02 13:00 | 82.9 | 83.6 |
+| Hyderabad | 2027-01-02 13:00 | 53.8 | 56.1 |
+| Chennai | 2027-01-02 13:00 | 46.9 | 56.6 |
+| Bengaluru | 2027-01-02 13:00 | 22.8 | 24.5 |
 
 ## Daily average PM2.5, last 7 days
 
 | day | city | hours | avg_pm2_5 | pm2_5_band |
 | --- | --- | --- | --- | --- |
-| 2027-01-01 | Kolkata | 15 | 112.6 | Poor |
-| 2027-01-01 | Mumbai | 15 | 84.2 | Moderate |
-| 2027-01-01 | Delhi | 15 | 79.6 | Moderate |
-| 2027-01-01 | Chennai | 15 | 57.5 | Satisfactory |
-| 2027-01-01 | Hyderabad | 15 | 41.6 | Satisfactory |
-| 2027-01-01 | Bengaluru | 15 | 26.0 | Good |
+| 2027-01-02 | Kolkata | 14 | 131.0 | Very poor |
+| 2027-01-02 | Delhi | 14 | 102.1 | Poor |
+| 2027-01-02 | Mumbai | 14 | 89.3 | Moderate |
+| 2027-01-02 | Hyderabad | 14 | 75.8 | Moderate |
+| 2027-01-02 | Chennai | 14 | 47.5 | Satisfactory |
+| 2027-01-02 | Bengaluru | 14 | 27.2 | Good |
+| 2027-01-01 | Kolkata | 24 | 119.3 | Poor |
+| 2027-01-01 | Delhi | 24 | 82.9 | Moderate |
+| 2027-01-01 | Mumbai | 24 | 81.7 | Moderate |
+| 2027-01-01 | Chennai | 24 | 56.2 | Satisfactory |
+| 2027-01-01 | Hyderabad | 24 | 45.9 | Satisfactory |
+| 2027-01-01 | Bengaluru | 24 | 26.6 | Good |
 | 2026-12-31 | Kolkata | 24 | 129.8 | Very poor |
 | 2026-12-31 | Mumbai | 24 | 84.0 | Moderate |
 | 2026-12-31 | Delhi | 24 | 67.7 | Moderate |
@@ -53,65 +59,59 @@ Last updated: 01 Jan 2027, 14:18 IST. PM values are in µg/m³ and are model est
 | 2026-12-27 | Mumbai | 24 | 51.0 | Satisfactory |
 | 2026-12-27 | Bengaluru | 24 | 14.7 | Good |
 | 2026-12-27 | Chennai | 24 | 12.4 | Good |
-| 2026-12-26 | Kolkata | 24 | 126.9 | Very poor |
-| 2026-12-26 | Delhi | 24 | 108.7 | Poor |
-| 2026-12-26 | Mumbai | 24 | 62.3 | Moderate |
-| 2026-12-26 | Hyderabad | 24 | 44.4 | Satisfactory |
-| 2026-12-26 | Bengaluru | 24 | 25.1 | Good |
-| 2026-12-26 | Chennai | 24 | 18.6 | Good |
 
 ## Cities ranked by PM2.5, last 7 days (1 = most polluted)
 
 | pollution_rank | city | avg_pm2_5 | worst_hour_pm2_5 |
 | --- | --- | --- | --- |
-| 1 | Kolkata | 138.5 | 254.3 |
-| 2 | Delhi | 88.9 | 213.7 |
-| 3 | Mumbai | 63.9 | 104.1 |
-| 4 | Hyderabad | 32.4 | 62.2 |
-| 5 | Chennai | 17.7 | 69.2 |
-| 6 | Bengaluru | 15.5 | 34.5 |
+| 1 | Kolkata | 139.1 | 254.3 |
+| 2 | Delhi | 87.0 | 213.7 |
+| 3 | Mumbai | 67.1 | 97.8 |
+| 4 | Hyderabad | 35.6 | 105.9 |
+| 5 | Chennai | 22.2 | 70.3 |
+| 6 | Bengaluru | 15.8 | 34.0 |
 
 ## Five most polluted hours of the day (all cities)
 
 | hour_of_day | avg_pm2_5 |
 | --- | --- |
-| 22:00 | 72.1 |
-| 21:00 | 71.5 |
-| 00:00 | 71.5 |
-| 23:00 | 70.9 |
-| 01:00 | 70.5 |
+| 22:00 | 74.2 |
+| 23:00 | 73.2 |
+| 21:00 | 73.2 |
+| 00:00 | 73.1 |
+| 01:00 | 72.0 |
 
 ## Does wind clear the air?
 
 | wind | hours | avg_pm2_5 |
 | --- | --- | --- |
-| 1. Calm (under 5 km/h) | 214 | 125.5 |
-| 2. Breezy (5 to 15 km/h) | 850 | 47.0 |
-| 3. Windy (15 km/h or more) | 34 | 21.9 |
+| 1. Calm (under 5 km/h) | 239 | 123.2 |
+| 2. Breezy (5 to 15 km/h) | 962 | 49.6 |
+| 3. Windy (15 km/h or more) | 35 | 25.6 |
 
 ## Change from the previous day (today is a partial day)
 
 | day | city | avg_pm2_5 | change |
 | --- | --- | --- | --- |
-| 2027-01-01 | Bengaluru | 26.0 | 15.8 |
-| 2027-01-01 | Chennai | 57.5 | 38.0 |
-| 2027-01-01 | Delhi | 79.6 | 11.9 |
-| 2027-01-01 | Hyderabad | 41.6 | 14.4 |
-| 2027-01-01 | Kolkata | 112.6 | -17.2 |
-| 2027-01-01 | Mumbai | 84.2 | 0.2 |
-| 2026-12-31 | Bengaluru | 10.2 | 1.8 |
-| 2026-12-31 | Chennai | 19.5 | 7.4 |
-| 2026-12-31 | Delhi | 67.7 | 3.0 |
-| 2026-12-31 | Hyderabad | 27.2 | 8.3 |
-| 2026-12-31 | Kolkata | 129.8 | -39.4 |
-| 2026-12-31 | Mumbai | 84.0 | 11.4 |
+| 2027-01-02 | Bengaluru | 27.2 | 0.6 |
+| 2027-01-02 | Chennai | 47.5 | -8.7 |
+| 2027-01-02 | Delhi | 102.1 | 19.2 |
+| 2027-01-02 | Hyderabad | 75.8 | 29.9 |
+| 2027-01-02 | Kolkata | 131.0 | 11.7 |
+| 2027-01-02 | Mumbai | 89.3 | 7.6 |
+| 2027-01-01 | Bengaluru | 26.6 | 16.4 |
+| 2027-01-01 | Chennai | 56.2 | 36.7 |
+| 2027-01-01 | Delhi | 82.9 | 15.2 |
+| 2027-01-01 | Hyderabad | 45.9 | 18.7 |
+| 2027-01-01 | Kolkata | 119.3 | -10.5 |
+| 2027-01-01 | Mumbai | 81.7 | -2.3 |
 
 ## Recent pipeline runs
 
 | run_at | days_requested | air_rows_added | weather_rows_added |
 | --- | --- | --- | --- |
+| 2027-01-02 13:43 | 3 | 138 | 138 |
 | 2027-01-01 14:18 | 3 | 150 | 150 |
 | 2026-12-31 13:56 | 3 | 144 | 144 |
 | 2026-12-30 13:53 | 3 | 138 | 138 |
 | 2026-12-29 14:13 | 3 | 24 | 24 |
-| 2026-12-29 10:05 | 3 | 108 | 108 |
